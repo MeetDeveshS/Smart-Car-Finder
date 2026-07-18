@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Car Finder</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <h1><b>Elite Car Directory</b></h1>
+    </header>
+    <main>
+        <section class="configurator">
+            <h2>ITS YOUR CHOICE</h2>
+            <form id="car-form">
+                <label for="car-make">Select Make:</label>
+                <select id="car-make">
+                    <option value="">Choose a make</option>
+                    <option value="sedan">Sedan</option>
+                    <option value="suv">SUV</option>
+                    <option value="electric">Electric</option>
+                </select>
+
+                <label for="car-price-range">Select Price Range:</label>
+                <select id="car-price-range">
+                    <option value="">Choose a price range</option>
+                    <option value="under-50-lakh">Under 50 Lakh</option>
+                    <option value="50-lakh-to-1-crore">Between 50 Lakh to 1 Crore</option>
+                    <option value="1-crore-plus">1 Crore Plus</option>
+                </select>
+
+                <button type="button" id="submit-btn">Analyze</button>
+            </form>
+        </section>
+        <section class="results">
+            <h2>Analysis Results</h2>
+            <div id="output-area"></div>
+        </section>
+    </main>
+    <script src="script.js"></script>
+
+    <h3>Your Experience..</h3>
+    <form>
+        <label>Name:</label><br>
+        <input type="text" placeholder="your name..">
+        <br>
+
+        <label>Email ID:</label><br>
+        <input type="text" placeholder="xyz@gmail.com">
+        <br>
+
+        <label>Comment:</label><br>
+        <input type="text" placeholder="Such a Vibrant Website. Helped alot to find my best one...">
+        <br>
+
+        <button>Submit</button>
+    </form>
+
+
+    <footer>
+        <p>&copy; Perfect Car Finder by Elite Car Directory, Inc. All rights reserved</p>
+    </footer>
+</body>
+
+</html>
